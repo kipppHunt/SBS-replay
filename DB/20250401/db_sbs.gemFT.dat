@@ -1602,34 +1602,35 @@ sbs.gemFT.dump_geometry_info = 1
 sbs.gemFT.trackchi2cut = 30.0
 
 # ADR 6/4/2025 - new C foil internal alignment after the Hall work in 5/23/2025. FT was not moved and results are not much different to the previous alignment:
-sbs.gemFT.m0.position =      -0.0022369     -0.00036415      0.00502309
-sbs.gemFT.m0.angle =       -1.257946       0.7992647    0.0005411054
-sbs.gemFT.m1.position =    -0.002265194    0.0007917635      0.07786703
-sbs.gemFT.m1.angle =       -1.426366       0.8320934     -0.04433291
-sbs.gemFT.m2.position =    0.0005446825   -0.0003887713        0.215573
-sbs.gemFT.m2.angle =       -1.390684       0.7070758       0.2329765
-sbs.gemFT.m3.position =     0.003801107     0.006557074       0.3545363
-sbs.gemFT.m3.angle =       -1.199645        0.657682      -0.1225277
-sbs.gemFT.m4.position =     0.005818726   -0.0009219661       0.5010956
-sbs.gemFT.m4.angle =       -1.069212       0.7700268       0.2237405
-sbs.gemFT.m5.position =     0.007708947     0.002225421       0.6379182
-sbs.gemFT.m5.angle =      -0.8773407       0.7423647     -0.07278594
-sbs.gemFT.m6.position =       -0.762689     0.003306672       0.7965693
-sbs.gemFT.m6.angle =      -0.9476139     -0.05164289      -0.1020087
-sbs.gemFT.m7.position =      -0.2509634      0.00220726       0.7489353
-sbs.gemFT.m7.angle =        -1.28469       0.1881764     -0.05187122
-sbs.gemFT.m8.position =       0.2618947   -0.0007084945       0.7804896
-sbs.gemFT.m8.angle =      -0.3826047       0.8674216     -0.01469593
-sbs.gemFT.m9.position =       0.7723072    0.0002291313       0.7300039
-sbs.gemFT.m9.angle =      -0.5272954        1.156329     -0.05911903
-sbs.gemFT.m10.position =      -0.7615725     0.004237384       0.9216153
-sbs.gemFT.m10.angle =      -0.8776847      -0.4339881     -0.07133304
-sbs.gemFT.m11.position =      -0.2492617     0.002797322       0.8750507
-sbs.gemFT.m11.angle =       -1.065186      -0.1956649      0.08009959
-sbs.gemFT.m12.position =       0.2616163     0.001318415       0.9096996
-sbs.gemFT.m12.angle =      -0.1481864       0.8391139     -0.02066269
-sbs.gemFT.m13.position =       0.7732439    0.0006903553       0.8551133
-sbs.gemFT.m13.angle =        -0.21104        1.855113     -0.05117343
+#vidura alignment here for testing
+sbs.gemFT.m0.position =    -0.002236895   -0.0003641498     0.005023093
+sbs.gemFT.m0.angle =       -1.258189       0.7996755    0.0005412108
+sbs.gemFT.m1.position =    -0.002123385    0.0009110375       0.0750622
+sbs.gemFT.m1.angle =       -1.134916       0.8510716     -0.05227546
+sbs.gemFT.m2.position =    0.0005408947   -0.0001986318       0.2119202
+sbs.gemFT.m2.angle =       -1.110621       0.8405585       0.2209847
+sbs.gemFT.m3.position =     0.003723236     0.006844014       0.3528699
+sbs.gemFT.m3.angle =       -1.148215       0.6722858       -0.126848
+sbs.gemFT.m4.position =     0.005697945   -0.0004926345       0.5003442
+sbs.gemFT.m4.angle =       -1.108652       0.7045988       0.2226046
+sbs.gemFT.m5.position =     0.007533002     0.002751254         0.63875
+sbs.gemFT.m5.angle =       -1.008398       0.5434902     -0.06974621
+sbs.gemFT.m6.position =      -0.7624911     0.003879825       0.7930997
+sbs.gemFT.m6.angle =        -1.10606       0.2832622       -0.118412
+sbs.gemFT.m7.position =      -0.2511613     0.002775131       0.7467425
+sbs.gemFT.m7.angle =       -1.067477       0.4281284     -0.02057042
+sbs.gemFT.m8.position =       0.2615946    -9.52931e-05       0.7815178
+sbs.gemFT.m8.angle =      -0.8911242       0.5222445    -0.009769461
+sbs.gemFT.m9.position =       0.7716904    0.0007709522       0.7317953
+sbs.gemFT.m9.angle =       -1.430638       0.8917217     -0.06262112
+sbs.gemFT.m10.position =      -0.7614477     0.004856533       0.9187901
+sbs.gemFT.m10.angle =       -1.107117       -0.078734     -0.08528113
+sbs.gemFT.m11.position =      -0.2493958     0.003410284       0.8719835
+sbs.gemFT.m11.angle =       -1.047488       0.2031181      0.09916495
+sbs.gemFT.m12.position =       0.2612443      0.00202408       0.9115007
+sbs.gemFT.m12.angle =      -0.8386497       0.5078234     -0.01125418
+sbs.gemFT.m13.position =       0.7724628     0.001305116       0.8598782
+sbs.gemFT.m13.angle =        -1.67192       0.8553207     -0.04867221
 
 
 ---------[ 2025-05-23 20:00:00 ] # Begin production running on LH2 with field ON.

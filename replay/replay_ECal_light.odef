@@ -25,7 +25,7 @@ block earm.tr.*
 # variable earm.ecal.scinttrig.adcelemID
 
 # Waveform data (think carefully before turning these on)
-#block earm.ecal.*samp*
+block earm.ecal.*samp*
 
 # Variables provided by M.Jones 4/4/2025
 #variable earm.ecal.a_p

@@ -46,7 +46,7 @@ void replay_gep(UInt_t runnum, Long_t nevents=-1, Long_t firstevent=1, const cha
     SBSECal* ecal =  new SBSECal("ecal", "ECal");
     ecal->SetDataOutputLevel(2);
     ecal->SetStoreRawHits(kTRUE); // Enabling writing out waveform information.
-    ecal->SetEnableMultiPulse(kTRUE); //Enabling finding all pulses above thres
+    ecal->SetEnableMultiPulse(kFALSE); //Enabling finding all pulses above thres
     earm->AddDetector( ecal );
     // // ECal VTP
     SBSVTP* ecalvtp = new SBSVTP("ecal.vtp", "ECal VTP");
@@ -134,7 +134,7 @@ void replay_gep(UInt_t runnum, Long_t nevents=-1, Long_t firstevent=1, const cha
     if ( prefix != "/adaqeb2/data1" ) pathlist.push_back( "/adaqeb2/data1" );
     if ( prefix != "/adaqeb3/data1" ) pathlist.push_back( "/adaqeb3/data1" );
     if ( prefix != "/cache/halla/sbs/GEp/raw" ) pathlist.push_back( "/cache/halla/sbs/GEp/raw" );
-    if ( prefix != "/cache/mss/halla/sbs/GEp/raw" ) pathlist.push_back( "/cache/mss/halla/sbs/GEp/raw" );
+    if ( prefix != "/cache/halla/sbs/GEp/raw" ) pathlist.push_back( "/cache/halla/sbs/GEp/raw" );
 
     for ( const auto& path : pathlist ) cout << "search paths = " << path << endl;
 
@@ -242,7 +242,7 @@ void replay_gep(UInt_t runnum, Long_t nevents=-1, Long_t firstevent=1, const cha
 
     TString cdef_filename = "replay_gep.cdef"; // TO BE MADE!
 
-    if( requiretrack > 0 ) cdef_filename = "replay_gep_farm.cdef";
+    if( requiretrack > 0 ) cdef_filename = "replay_gep_farm_tight.cdef";
     
     cdef_filename.Prepend( prefix );
 
