@@ -591,6 +591,7 @@ sbs.optics_origin = 0.0 0.0 3.7034
 sbs.optics_order = 5
 # number of nonzero terms = 126
 # total number of terms = 252
+
 # Expansion is: u = sum_{i,j,k,l,m}=0^{i+j+k+l+m<=order} Cu_{ijklm} xfp^i * yfp^j * xpfp^k * ypfp^l * xtar^m, 
 # u = xptar, yptar, ytar, p*thetabend. Columns are:
 #          Cxptar          Cyptar           Cytar     Cpthetabend   i j k l m
@@ -847,6 +848,7 @@ sbs.optics_parameters =
     8.9192742e-12  -1.2300053e-11   2.9016963e-11  -5.5246242e-11   0 0 1 0 4
     9.5997632e-13   1.2643807e-12  -7.5133225e-13  -1.8645712e-11   0 0 0 1 4
     2.5081501e-12  -3.1027911e-12   7.5737513e-12  -1.7666143e-11   0 0 0 0 5
+
 
 
 sbs.forwardoptics_order = 5
